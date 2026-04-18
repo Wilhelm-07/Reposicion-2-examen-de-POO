@@ -1,0 +1,6 @@
+@_20211900034_WilhelmMijailAlcerroSierra_WebApi_HostAddress = http://localhost:5044
+
+GET {{_20211900034_WilhelmMijailAlcerroSierra_WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
